@@ -11,7 +11,7 @@ This project was completed as part of the **CodeAlpha Data Analytics Internship*
 ## Dataset
 
 - **Dataset:** Google Play Store Apps
-- **File:** `data/googleplaystore.csv`
+- **File:** `googleplaystore.csv`
 - **Rows:** 10,841
 - **Columns:** 13
 
